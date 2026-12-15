@@ -2,6 +2,10 @@
 
 **Student:** Khaled Yahya Bnhomaed
 
+**Repository:** https://github.com/Itzcskh/assignment2
+
+**Where to start:** open `lib/main.dart` first. It holds the light and dark themes, the custom font setup and the theme toggle. Then open `lib/registration_screen.dart` for the validated registration form. Screenshots are at the end of this file.
+
 Builds on Assignment 1 (Profile Card + Catalog).
 
 ## Part 1: Theme the A1 app (3 marks)
