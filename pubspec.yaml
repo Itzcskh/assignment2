@@ -1,0 +1,22 @@
+name: assignment2
+description: Assignment 2 - Styling, Input and Forms (builds on Assignment 1 Profile Card + Catalog).
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: GoogleSansCustom
+      fonts:
+        - asset: assets/fonts/GoogleSans-Regular.ttf
