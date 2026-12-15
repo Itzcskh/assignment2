@@ -8,13 +8,13 @@
 
 Builds on Assignment 1 (Profile Card + Catalog).
 
-## Part 1: Theme the A1 app (3 marks)
+## Part 1: Theme the A1 app
 1. **Light and dark themes:** `lib/main.dart` defines both themes in `MaterialApp` with `ColorScheme.fromSeed(seedColor: Colors.teal, brightness: ...)`. `themeMode` starts as `ThemeMode.system`.
 2. **Manual toggle:** a `Switch` in the `AppBar` of every screen switches between light and dark.
 3. **Custom font:** `GoogleSansCustom` is declared in `pubspec.yaml` and applied once through the theme's `textTheme`. No `Text` widget sets a font.
 4. **Theme values only:** `ProfileScreen` and `CatalogScreen` take all colors from `Theme.of(context).colorScheme` and all text styles from `Theme.of(context).textTheme`. There are no hard-coded colors in the screen widgets. Fixed colors exist only in the theme definition.
 
-## Part 2: Registration form (5 marks)
+## Part 2: Registration form
 `lib/registration_screen.dart` contains a `Form` with a `GlobalKey<FormState>`.
 
 | Field | Widget | Validation |
